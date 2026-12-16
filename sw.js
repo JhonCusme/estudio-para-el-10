@@ -1,5 +1,5 @@
 /* Service worker: funciona sin internet una vez abierta la app */
-const V = 'estudio10-v2';
+const V = 'estudio10-v3';
 const SHELL = ['./', 'index.html', 'app.js', 'data.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 
