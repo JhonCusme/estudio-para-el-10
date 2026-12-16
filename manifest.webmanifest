@@ -1,0 +1,17 @@
+{
+  "name": "Estudio para el 10",
+  "short_name": "Estudio 10",
+  "description": "Estudia tus guías con juegos, tarjetas, examen y modo voz.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17315e",
+  "theme_color": "#17315e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
